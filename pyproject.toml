@@ -1,0 +1,35 @@
+[project]
+name = "section2atlas"
+version = "0.1.0"
+description = "Register coronal mouse brain sections to the DeMBA developmental atlas and read out fluorescence per region"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "Sergio Bernal-Garcia", email = "smb2318@columbia.edu" }]
+# itk-elastix ships wheels for CPython 3.10 and 3.11 only (checked on PyPI,
+# 2026-10-19); on any other version uv would try to compile it and fail.
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "numpy",
+    "scipy",
+    "tifffile",
+    "imagecodecs",
+    "matplotlib",
+    "itk-elastix",
+]
+
+[project.scripts]
+section2atlas = "section2atlas.cli:main"
+
+[dependency-groups]
+dev = ["pytest"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/section2atlas"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

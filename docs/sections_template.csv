@@ -1,0 +1,4 @@
+file,animal,age,order,z_mm,z_frame,rotX_deg,rotY_deg,mirrored,dapi_channel,signal_channel,notes
+P14_brain5_s01.tif,P14_brain5,P14,1,5.000,abba,-5.0,2.0,no,1,,example values
+P14_brain5_s02.tif,P14_brain5,P14,2,5.500,abba,-5.0,2.0,yes,1,,example values; mounted mirror-imaged; flipped in ABBA
+P14_brain5_s03.tif,P14_brain5,P14,3,,,,,no,1,,example values; not registered in ABBA
